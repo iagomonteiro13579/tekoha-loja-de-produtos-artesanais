@@ -18,6 +18,16 @@ test('flor de cerejeira preserva preço fechado do pacote de seis',()=>{
 test('mesma oferta agrupa quantidades; unidade e lote permanecem separados',()=>{
  const bag=[];m.addToBag(bag,products,'concha',1,2);m.addToBag(bag,products,'concha',1,1);m.addToBag(bag,products,'concha',20,1);
  assert.equal(bag.length,2);assert.equal(m.summarize(bag,products).units,23);assert.equal(m.summarize(bag,products).total,46000);
+ const custom=[];
+ m.addToBag(custom,products,'pote-pate-165g',20,1);
+ m.addToBag(custom,products,'pote-pate-165g',20,1,true);
+ const priced=m.summarize(custom,products);
+ assert.equal(custom.length,2);
+ assert.equal(priced.lines[0].cents,priced.lines[1].cents);
+ assert.equal(priced.lines[1].personalized,true);
+ m.addToBag(custom,products,'pote-pate-165g',20,1,true);
+ assert.equal(custom.length,2);assert.equal(custom[1].quantity,2);
+ assert.equal(m.summarize(custom,products).units,60);
 });
 test('recusa oferta inexistente, produto sem preço e quantidades inválidas',()=>{
  for(const q of [0,-1,1.5,NaN,Infinity,21,'2'])assert.throws(()=>m.addToBag([],products,'concha',20,q));

@@ -19,13 +19,13 @@
     });
     return result;
   }
-  function addToBag(bag, products, id, pack, quantity) {
+  function addToBag(bag, products, id, pack, quantity, personalized=false) {
     const product=products.find(p=>p.id===id);
     const offer=product?.offers.find(o=>o.pack===pack);
     if(!offer || !Number.isSafeInteger(quantity) || quantity<1 || quantity>20)throw new Error('Oferta ou quantidade inválida.');
-    const key=id+':'+pack, existing=bag.find(row=>row.key===key);
+    const key=id+':'+pack+(personalized?':personalizado':''), existing=bag.find(row=>row.key===key);
     if(existing && existing.quantity+quantity>20)throw new Error('Limite de 20 pacotes por seleção nesta prévia.');
-    if(existing)existing.quantity+=quantity;else bag.push({key,id,pack,quantity});
+    if(existing)existing.quantity+=quantity;else bag.push({key,id,pack,quantity,personalized});
     return bag;
   }
   function pickPreview(candidates, previousId, random=Math.random){

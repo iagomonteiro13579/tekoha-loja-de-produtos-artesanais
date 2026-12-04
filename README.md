@@ -17,13 +17,15 @@ Branco, tipografia Garamond e detalhes em ouro ancestral dão espaço às imagen
 
 ## Uma experiência feita para explorar
 
-- **Vitrine editorial:** 16 produtos em quatro seções, cards sem bordas e informações essenciais.
+- **Vitrine editorial:** 16 produtos em quatro seções, cards com borda creme discreta e informações essenciais.
 - **Catálogo:** 28 entradas e 84 imagens organizadas por produto.
 - **Navegação contextual:** mega menu com prévias que acompanham o item selecionado e acesso direto às categorias.
 - **Descoberta por aroma:** alternância de produtos compatíveis; referências apenas pela cor são identificadas separadamente.
 - **Filtros combinados:** categoria, formato, aroma, medida, coleção, peça, preço e venda por unidade ou lote.
 - **Galerias:** imagens de velas apagadas e acesas, troca no hover, miniaturas, ampliação e produtos relacionados.
 - **Sacola de simulação:** seleção por unidade/lote e totais calculados em centavos.
+- **Personalização:** opção em cada produto, com escolha de quantidade e a mesma base de preços; itens personalizados ficam identificados na sacola.
+- **Área de conta:** interface com assinatura dourada, ação principal em verde musgo e contornos terracota; autenticação ainda em preparação.
 - **Layout responsivo:** quatro colunas no desktop, duas em telas estreitas e navegação própria para celular.
 - **Cuidados de acessibilidade:** teclado, foco visível, nomes acessíveis e respeito às preferências de movimento e transparência reduzidos.
 
@@ -59,7 +61,7 @@ cd tekoha-loja-de-produtos-artesanais
 docker compose up --build -d
 ```
 
-Abra **http://127.0.0.1:8080/**. Se o repositório estiver privado, o clone exige uma conta com acesso.
+Abra **http://127.0.0.1:8080/**.
 
 ```sh
 # Conferir o contêiner

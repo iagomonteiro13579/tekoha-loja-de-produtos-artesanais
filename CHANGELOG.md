@@ -11,3 +11,7 @@
 - Arquivos de interface versionados nas URLs para atualizar o cache do navegador.
 
 O protótipo continua sem autenticação, envio de pedidos, pagamento ou fluxo de contato. Os oito testes incluem verificação de preços iguais e agrupamento independente de itens personalizados.
+
+## Ajuste posterior de bordas
+
+Bordas existentes padronizadas em terracota de 1 px, seguindo o botão Google. Campos de conta com interior cinza; ação principal preservada em verde musgo com texto branco.

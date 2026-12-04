@@ -17,7 +17,7 @@ Branco, tipografia Garamond e detalhes em ouro ancestral dão espaço às imagen
 
 ## Uma experiência feita para explorar
 
-- **Vitrine editorial:** 16 produtos em quatro seções, cards com borda creme discreta e informações essenciais.
+- **Vitrine editorial:** 16 produtos em quatro seções, cards com borda fina terracota e informações essenciais.
 - **Catálogo:** 28 entradas e 84 imagens organizadas por produto.
 - **Navegação contextual:** mega menu com prévias que acompanham o item selecionado e acesso direto às categorias.
 - **Descoberta por aroma:** alternância de produtos compatíveis; referências apenas pela cor são identificadas separadamente.

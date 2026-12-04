@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 280" role="img" aria-labelledby="title desc">
+  <title id="title">TEKOHÁ</title>
+  <desc id="desc">Símbolo botânico verde e dourado da TEKOHÁ, com nome em ouro ancestral, sobre fundo transparente.</desc>
+  <g fill="none" stroke="#214030" stroke-width="4.8" stroke-linecap="round">
+    <path d="M85 63 C72 83 70 101 74 124 C80 160 108 183 154 185 C201 185 229 160 235 124 C239 101 235 82 222 63"/>
+  </g>
+  <path fill="#254536" d="M99 82 C128 83 145 98 153 139 C125 131 105 115 99 82Z"/>
+  <path fill="#254536" d="M208 82 C179 83 162 98 154 139 C182 131 202 115 208 82Z"/>
+  <path fill="#99774A" d="M154 44 C144 63 137 80 137 97 C137 114 143 128 154 139 C165 128 171 114 171 97 C171 80 164 63 154 44Z"/>
+  <path fill="#214030" d="M154 151 C149 158 147 162 147 168 C147 172 150 175 154 175 C158 175 161 172 161 168 C161 162 159 158 154 151Z"/>
+  <path fill="#99774A" d="M154 7 C155 15 159 19 169 20 C159 21 155 25 154 34 C153 25 149 21 139 20 C149 19 153 15 154 7Z"/>
+  <path fill="#99774A" d="M251 196 C252 200 254 202 259 202 C254 203 252 205 251 210 C250 205 248 203 243 202 C248 202 250 200 251 196Z"/>
+  <text x="155" y="252" fill="#C8A96E" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="38" letter-spacing="6.5">TEKOHÁ</text>
+</svg>

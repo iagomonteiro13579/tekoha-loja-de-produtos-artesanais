@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#FFFFFF">
+    <meta name="description" content="TEKOHÁ — protótipo de loja de velas e produtos artesanais.">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+    <title>TEKOHÁ · Velas e produtos artesanais</title>
+    <link rel="icon" type="image/svg+xml" href="assets/logo-tekoha.svg">
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="catalog-data.js"></script>
+    <script defer src="catalog-model.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Ir para o conteúdo</a>
+    <div class="prototype-strip">PRÉVIA · PREÇOS DE REFERÊNCIA · SEM VENDAS</div>
+    <header class="site-header" id="siteHeader">
+      <div class="header-inner">
+        <a class="header-caption" href="#/sobre">Feito à mão, com presença.</a>
+        <button class="icon-button menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+        </button>
+        <a class="brand" href="#/" aria-label="TEKOHÁ, voltar ao início">TEKOHÁ</a>
+        <nav class="desktop-nav" aria-label="Navegação principal">
+          <div class="nav-item" data-menu="velas"><button class="nav-trigger" aria-expanded="false" aria-controls="megaMenu">Velas</button></div>
+          <div class="nav-item" data-menu="sabonetes"><button class="nav-trigger" aria-expanded="false" aria-controls="megaMenu">Sabonetes</button></div>
+          <div class="nav-item" data-menu="escalda-pes"><button class="nav-trigger" aria-expanded="false" aria-controls="megaMenu">Escalda-pés</button></div>
+          <div class="nav-item" data-menu="incensos"><button class="nav-trigger" aria-expanded="false" aria-controls="megaMenu">Incensos</button></div>
+          <div class="nav-item" data-menu="aromas"><button class="nav-trigger" aria-expanded="false" aria-controls="megaMenu">Aromas</button></div>
+          <div class="nav-item" data-menu="aromatizadores"><button class="nav-trigger" aria-expanded="false" aria-controls="megaMenu">Aromatizadores</button></div>
+          <div class="nav-item" data-menu="kits"><button class="nav-trigger" aria-expanded="false" aria-controls="megaMenu">Kits & coleções</button></div>
+        </nav>
+        <div class="header-actions">
+          <button class="icon-button" id="accountButton" aria-label="Área da conta" title="Área da conta">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.7"/><path d="M4.5 20c.7-4 3.2-6 7.5-6s6.8 2 7.5 6"/></svg>
+          </button>
+          <button class="icon-button bag-button" id="bagButton" aria-label="Abrir sacola" title="Sacola">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 8h15l-1 12h-13l-1-12Z"/><path d="M9 9V6.5a3 3 0 0 1 6 0V9"/></svg><span class="bag-count">0</span>
+          </button>
+        </div>
+      </div>
+      <div class="mega-menu" id="megaMenu" hidden></div>
+    </header>
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Menu móvel" hidden></nav>
+    <main id="main" tabindex="-1"></main>
+    <footer class="site-footer">
+      <div class="footer-grid page-shell">
+        <div class="footer-brand"><img src="assets/logo-tekoha.svg" alt="TEKOHÁ, símbolo botânico verde e dourado"><p>Loja de produtos artesanais</p></div>
+        <div><h2>Explorar</h2><a href="#/loja">Todos os produtos</a><a href="#/loja?categoria=Velas">Velas</a><a href="#/aromas">Aromas</a><a href="#/loja?categoria=Kits">Kits & coleções</a></div>
+        <div><h2>Informações</h2><a href="#/sobre">Sobre a TEKOHÁ</a><a href="#/cuidados">Cuidados com velas</a><a href="#/entrega-trocas">Entrega e trocas</a><a href="#/privacidade">Privacidade</a><a href="#/entrar">Minha conta</a></div>
+      </div>
+      <div class="footer-bottom page-shell"><span>© 2026 TEKOHÁ</span><span>Prévia de catálogo. Fotografias recriadas e conceitos sujeitos à aprovação.</span></div>
+    </footer>
+    <dialog class="lightbox" id="lightbox" aria-label="Galeria ampliada"><button class="dialog-close" data-close-dialog aria-label="Fechar imagem">×</button><div class="zoom-viewport"><button class="zoom-image-button" id="zoomImageToggle" aria-label="Aproximar imagem" aria-pressed="false"><img id="lightboxImage" src="assets/products/copo-cinza-dourado/01-apagada.webp" alt="Imagem ampliada"></button></div><div class="lightbox-controls"><button id="previousImage" aria-label="Imagem anterior">Anterior</button><span id="imagePosition" aria-live="polite"></span><button id="nextImage" aria-label="Próxima imagem">Próxima</button></div></dialog>
+    <noscript><p class="noscript">Ative o JavaScript para explorar o catálogo e suas galerias.</p></noscript>
+  </body>
+</html>
